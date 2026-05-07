@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle, #1a1a2e, #16213e, #0f3460);
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+.score, .lives {
+    font-size: 20px;
+    margin: 10px;
+    display: inline-block;
+    margin: 0 20px;
+}
+
+#gameCanvas {
+    border: 2px solid #00ff00;
+    background: #000;
+    display: block;
+    margin: 10px auto;
+    box-shadow: 0 0 20px #00ff00;
+}
+
+.game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid #00ff00;
+    display: none;
+    z-index: 100;
+}
+
+.game-over h2 {
+    color: #ff0000;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.game-over button {
+    background: #00ff00;
+    color: #000;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-family: 'Courier New', monospace;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.game-over button:hover {
+    background: #fff;
+    transform: scale(1.1);
+}
+
+.controls {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888;
+}
+
+@keyframes explosion {
+    0% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(2); }
+}
+
+.explosion {
+    animation: explosion 0.3s ease-out;
+}

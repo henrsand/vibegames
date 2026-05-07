@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunar Lander</title>
+    <link rel="stylesheet" href="lunarlander.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Lunar Lander</h1>
+        <div class="game-info">
+            <div class="info-panel">
+                <div class="info-item">
+                    <span>Fuel:</span>
+                    <div class="fuel-bar">
+                        <div id="fuel-level" class="fuel-level"></div>
+                    </div>
+                    <span id="fuel-text">100%</span>
+                </div>
+                <div class="info-item">
+                    <span>Altitude:</span>
+                    <span id="altitude">0 m</span>
+                </div>
+                <div class="info-item">
+                    <span>Velocity:</span>
+                    <span id="velocity">0.0 m/s</span>
+                </div>
+                <div class="info-item">
+                    <span>Score:</span>
+                    <span id="score">0</span>
+                </div>
+            </div>
+            <div class="controls-info">
+                <div class="control-item">↑ Main Thruster</div>
+                <div class="control-item">← → Side Thrusters</div>
+                <div class="control-item">R Reset Game</div>
+            </div>
+        </div>
+        <div class="game-container">
+            <canvas id="game-canvas" width="800" height="600"></canvas>
+            <div id="game-message" class="game-message hidden"></div>
+        </div>
+        <div class="game-status">
+            <button id="reset-btn">Reset Game</button>
+            <button id="pause-btn">Pause</button>
+        </div>
+    </div>
+    <script src="lunarlander.js"></script>
+</body>
+</html>
